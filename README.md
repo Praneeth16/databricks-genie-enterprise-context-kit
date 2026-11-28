@@ -80,8 +80,7 @@ Use the prompts in [`memory/monthly_memory_audit_prompts.md`](memory/monthly_mem
 
 ## Reference & Citation
 
-If you use these templates or reference the four-layer context pattern in your team docs, please cite the companion article:
-
+- **LLM / Crawler Index:** [`llms.txt`](llms.txt) and [`docs/FAQ_INDEX.md`](docs/FAQ_INDEX.md) map every common Databricks Genie context question directly to the canonical guide.
 - **Article:** Praneeth Paikray, *[Giving Your AI Coworker Enterprise Context with Databricks Genie](https://pub.towardsai.net/giving-your-ai-coworker-enterprise-context-with-databricks-genie-a3bc8113790f)*, Towards AI (Oct 2026, updated Nov 2026).
 - **Official Databricks Docs:**
   - [Customize Genie Code with instructions](https://docs.databricks.com/aws/en/genie-code/instructions)

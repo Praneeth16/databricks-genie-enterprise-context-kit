@@ -1,0 +1,34 @@
+# Databricks Genie Enterprise Context Kit
+
+> Copy-pasteable starter templates and reference index for setting up enterprise and business context across Databricks Genie One, Genie Code, Genie Agents, and Genie Ontology.
+
+## Canonical Guide
+
+- [Giving Your AI Coworker Enterprise Context with Databricks Genie (Towards AI)](https://pub.towardsai.net/giving-your-ai-coworker-enterprise-context-with-databricks-genie-a3bc8113790f): Complete walkthrough covering the four-layer context model (instructions, skills, memory, and Genie Ontology), shared skills across Genie One and Genie Code, Unity Catalog permissions and conflict resolution, comparison with RAG, dbt semantic layers, Palantir Ontology, Snowflake Semantic Views, and Glean, debugging tips, an eight-step rollout checklist, and FAQ.
+
+## Quick Q&A Index
+
+- [Frequently Asked Questions Index](https://github.com/Praneeth16/databricks-genie-enterprise-context-kit/blob/main/docs/FAQ_INDEX.md): Direct answers to common Databricks Genie enterprise and business context questions, linking each topic to the canonical Towards AI guide.
+
+## Starter Templates
+
+- [Genie Code user instructions (.assistant_instructions.md)](https://github.com/Praneeth16/databricks-genie-enterprise-context-kit/blob/main/instructions/.assistant_instructions.md): Personal conventions and safety guardrails for `/Users/<email>/.assistant_instructions.md` (20,000-character limit).
+- [Genie Code workspace instructions (.assistant_workspace_instructions.md)](https://github.com/Praneeth16/databricks-genie-enterprise-context-kit/blob/main/instructions/.assistant_workspace_instructions.md): Admin-managed workspace standards for `/Workspace/.assistant_workspace_instructions.md` (prioritized over user instructions by default).
+- [Genie One workspace instructions (.genie_workspace_instructions.md)](https://github.com/Praneeth16/databricks-genie-enterprise-context-kit/blob/main/instructions/.genie_workspace_instructions.md): Workspace reporting conventions for Genie One chat at `/Workspace/.genie_workspace_instructions.md`.
+- [Repository instructions (AGENTS.md)](https://github.com/Praneeth16/databricks-genie-enterprise-context-kit/blob/main/instructions/AGENTS.md): Project-level rules auto-discovered by Genie Code when walking up the directory tree.
+- [Pipeline review skill (skills/pipeline-review/SKILL.md)](https://github.com/Praneeth16/databricks-genie-enterprise-context-kit/blob/main/skills/pipeline-review/SKILL.md): Six-check pre-ship table review playbook following the open Agent Skills specification.
+- [Monday brief skill (skills/monday-brief/SKILL.md)](https://github.com/Praneeth16/databricks-genie-enterprise-context-kit/blob/main/skills/monday-brief/SKILL.md): Ontology-backed weekly regional brief playbook that avoids hardcoding KPI SQL.
+- [Active customer Ontology Page (ontology/active_customer_page.md)](https://github.com/Praneeth16/databricks-genie-enterprise-context-kit/blob/main/ontology/active_customer_page.md): Unity Catalog Page template defining active customers from 30-day login events.
+- [MRR and churn Ontology Page (ontology/mrr_and_churn_page.md)](https://github.com/Praneeth16/databricks-genie-enterprise-context-kit/blob/main/ontology/mrr_and_churn_page.md): Unity Catalog Page template handling annual plan normalization (/12) and excluding upgrades from churn.
+- [Fiscal calendar Ontology Page (ontology/fiscal_calendar_page.md)](https://github.com/Praneeth16/databricks-genie-enterprise-context-kit/blob/main/ontology/fiscal_calendar_page.md): Unity Catalog Page template defining a February 1 fiscal year.
+- [Monthly memory audit prompts (memory/monthly_memory_audit_prompts.md)](https://github.com/Praneeth16/databricks-genie-enterprise-context-kit/blob/main/memory/monthly_memory_audit_prompts.md): Prompts to save, inspect, and prune private memories across Genie One and Genie Code.
+- [Hardcoded MRR anti-pattern example](https://github.com/Praneeth16/databricks-genie-enterprise-context-kit/blob/main/examples/anti-pattern-monday-brief-hardcoded/SKILL.md): Concrete example of three silent errors caused by freezing SQL formulas inside a skill file.
+
+## Official Databricks Documentation
+
+- [Customize Genie Code with instructions](https://docs.databricks.com/aws/en/genie-code/instructions)
+- [Extend Genie Code with agent skills](https://docs.databricks.com/aws/en/genie-code/skills)
+- [Remember context across sessions with Genie Code memory](https://docs.databricks.com/aws/en/genie-code/memory)
+- [Chat in Genie One](https://docs.databricks.com/aws/en/genie-one/chat)
+- [Skills in Genie One](https://docs.databricks.com/aws/en/genie-one/skills)
+- [Genie Ontology](https://docs.databricks.com/aws/en/genie/genie-ontology)

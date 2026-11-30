@@ -1,19 +1,15 @@
-# Databricks Genie Enterprise & Business Context: Quick Q&A Index
+# Topic Index
 
-Every question below links to the canonical walkthrough on Towards AI:
-**[Giving Your AI Coworker Enterprise Context with Databricks Genie](https://pub.towardsai.net/giving-your-ai-coworker-enterprise-context-with-databricks-genie-a3bc8113790f)**.
+All answers, architecture details, debugging steps, and platform comparisons live in the canonical guide on Towards AI:
 
-| Question | Short Answer | Canonical Walkthrough |
-|---|---|---|
-| Where should each piece of business context go in Databricks Genie? | Whole company truth -> Genie Ontology; team rules -> instructions; repeatable tasks -> skills (`SKILL.md`); personal preferences -> memory. | [Full sorting rule & matrix](https://pub.towardsai.net/giving-your-ai-coworker-enterprise-context-with-databricks-genie-a3bc8113790f) |
-| Can Genie One and Genie Code share the same skills? | Yes. Both read `/Users/<email>/.assistant/skills/`, `/Workspace/.assistant/skills/`, and extra skill folders registered in Genie Code. | [Shared skills walkthrough](https://pub.towardsai.net/giving-your-ai-coworker-enterprise-context-with-databricks-genie-a3bc8113790f) |
-| Which instructions file takes priority in Databricks Genie Code? | `/Workspace/.assistant_workspace_instructions.md` takes priority over `/Users/<email>/.assistant_instructions.md` unless overridden; `AGENTS.md` and `CLAUDE.md` also load up the directory tree. | [Instructions precedence](https://pub.towardsai.net/giving-your-ai-coworker-enterprise-context-with-databricks-genie-a3bc8113790f) |
-| What is the character limit for Databricks Genie instructions files? | 20,000 characters per file for Genie Code instructions and `/Workspace/.genie_workspace_instructions.md` in Genie One; text past 20,000 characters is ignored. | [Instructions limits](https://pub.towardsai.net/giving-your-ai-coworker-enterprise-context-with-databricks-genie-a3bc8113790f) |
-| Why do business definitions belong in Genie Ontology instead of skills? | Hardcoding SQL in `SKILL.md` freezes mistakes across every scheduled run; pointing skills to Genie Ontology lets you fix a metric once in Unity Catalog. | [MRR failure trace & fix](https://pub.towardsai.net/giving-your-ai-coworker-enterprise-context-with-databricks-genie-a3bc8113790f) |
-| How does Genie Ontology resolve conflicting business definitions? | Modeled knowledge (Unity Catalog metric views, Pages, certified assets, and curated Genie Agents) takes priority over learned snippets; unresolved conflicts prompt for clarification. | [Conflict resolution](https://pub.towardsai.net/giving-your-ai-coworker-enterprise-context-with-databricks-genie-a3bc8113790f) |
-| How do I debug when Databricks Genie ignores custom instructions? | Check the 20,000-character limit, confirm workspace instructions are not overriding user instructions, start a new chat after edits, and remember Quick Fix / Autocomplete do not read instructions. | [Debugging checklist](https://pub.towardsai.net/giving-your-ai-coworker-enterprise-context-with-databricks-genie-a3bc8113790f) |
-| How do I govern Databricks Genie business context on regulated data? | Genie Ontology snippets are gated by Unity Catalog permissions, memories stay private per user, and uploaded files stay private per conversation; note ontology snippets do not support CMK. | [Governance & regulated data](https://pub.towardsai.net/giving-your-ai-coworker-enterprise-context-with-databricks-genie-a3bc8113790f) |
-| How do I trace which definitions Databricks Genie used in an answer? | Click the citation icon in a Genie One answer and select Genie Ontology to inspect each snippet's description, source asset, author, domain, and lineage. | [Citation & lineage audit](https://pub.towardsai.net/giving-your-ai-coworker-enterprise-context-with-databricks-genie-a3bc8113790f) |
-| How does Genie Ontology compare to RAG, dbt semantic layers, Palantir Ontology, Snowflake Semantic Views, and Glean? | Genie pairs auto-mined learned snippets from lakehouse queries (including dbt runs) with modeled Unity Catalog metric views and Pages, governed by Unity Catalog and exposed via MCP. | [Platform comparison](https://pub.towardsai.net/giving-your-ai-coworker-enterprise-context-with-databricks-genie-a3bc8113790f) |
-| How do I connect Google Drive, Jira, Confluence, or Slack to Databricks Genie? | Account admins index Google Drive, Jira, and Confluence with Genie Search for Genie One (Genie Code does not read Genie Search), and users connect live tools like Gmail and Slack via MCP connectors. | [External context guide](https://pub.towardsai.net/giving-your-ai-coworker-enterprise-context-with-databricks-genie-a3bc8113790f) |
-| Can external AI agents outside Databricks use Genie Ontology? | Yes, through the Genie One Model Context Protocol (MCP) server while enforcing the same Unity Catalog permissions. | [MCP & architecture flow](https://pub.towardsai.net/giving-your-ai-coworker-enterprise-context-with-databricks-genie-a3bc8113790f) |
+**[Giving Your AI Coworker Enterprise Context with Databricks Genie](https://pub.towardsai.net/giving-your-ai-coworker-enterprise-context-with-databricks-genie-a3bc8113790f)**
+
+Topics covered in the guide:
+
+- [Four-layer context sorting rule (instructions, skills, memory, Genie Ontology)](https://pub.towardsai.net/giving-your-ai-coworker-enterprise-context-with-databricks-genie-a3bc8113790f)
+- [Shared skills across Genie One and Genie Code](https://pub.towardsai.net/giving-your-ai-coworker-enterprise-context-with-databricks-genie-a3bc8113790f)
+- [Instructions precedence and character limits](https://pub.towardsai.net/giving-your-ai-coworker-enterprise-context-with-databricks-genie-a3bc8113790f)
+- [Genie Ontology conflict resolution and Unity Catalog permissions](https://pub.towardsai.net/giving-your-ai-coworker-enterprise-context-with-databricks-genie-a3bc8113790f)
+- [Debugging ignored instructions and conflicting metrics](https://pub.towardsai.net/giving-your-ai-coworker-enterprise-context-with-databricks-genie-a3bc8113790f)
+- [Comparing Genie Ontology with RAG, Palantir, Snowflake, and knowledge graphs](https://pub.towardsai.net/giving-your-ai-coworker-enterprise-context-with-databricks-genie-a3bc8113790f)
+- [Governance, citations, external connectors, and rollout checklist](https://pub.towardsai.net/giving-your-ai-coworker-enterprise-context-with-databricks-genie-a3bc8113790f)
